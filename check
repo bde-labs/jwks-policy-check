@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+python3 -B -m unittest discover -s tests -p 'test_*.py' -v
+python3 -B -m jwks_policy_check.cli samples/valid_public_jwks.json > /dev/null
+if python3 -B -m jwks_policy_check.cli samples/broken_public_jwks.json > /dev/null; then
+  exit 1
+else
+  status=$?
+  test "$status" -eq 1
+fi
+python3 -B -m jwks_policy_check.cli --allow-private samples/valid_private_jwks.json > /dev/null
