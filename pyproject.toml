@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jwks-policy-check"
+version = "0.1.0"
+description = "Validate JWK sets and audit cryptographic migration policies offline."
+requires-python = ">=3.9"
+license = {text = "MIT"}
+keywords = ["jwks", "jwk", "jose", "oauth", "oidc", "security"]
+dependencies = []
+
+[project.scripts]
+jwks-policy-check = "jwks_policy_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/jwks-policy-check"
+Repository = "https://github.com/bde-labs/jwks-policy-check"
+Issues = "https://github.com/bde-labs/jwks-policy-check/issues"
+
+[tool.setuptools]
+packages = ["jwks_policy_check"]
