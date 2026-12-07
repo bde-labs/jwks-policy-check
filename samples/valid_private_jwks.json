@@ -1,0 +1,23 @@
+{
+  "keys": [
+    {
+      "kty": "OKP",
+      "crv": "Ed25519",
+      "x": "11qYAYKxCrfVS_7TyWQHOg7hcvPapiMlrwIaaPcHURo",
+      "d": "nWGxne_9WmC6hEr0kuwsxJcDzqZ3BJGZy2Gki4KIrpA",
+      "kid": "ed25519-priv",
+      "use": "sig",
+      "alg": "EdDSA"
+    },
+    {
+      "kty": "oct",
+      "k": "QkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkI",
+      "kid": "hmac-sample",
+      "alg": "HS256",
+      "key_ops": [
+        "sign",
+        "verify"
+      ]
+    }
+  ]
+}
